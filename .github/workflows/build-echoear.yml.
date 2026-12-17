@@ -1049,3 +1049,4 @@ jobs:
         with:
           name: echoear-music-screen-firmware
           path: src/build/merged-binary.bin
+
